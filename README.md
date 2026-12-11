@@ -1,6 +1,6 @@
 1Mproject
 
-This repository contains scripts and model files for high-throughput screening of Suzuki–Miyaura coupling products. The project aims to identify molecules with reduced first singlet excitation energy and appreciable oscillator strength by comparing ZINDO and machine-learning predictions with TDDFT reference calculations.
+This repository contains scripts and model files for high-throughput screening of Suzuki–Miyaura coupling products.
 
 The calculation workflow is SMILES → Open Babel structure generation and conformer selection → PM7 geometry optimization → ZINDO calculation → Multiwfn analysis → ML prediction. Molecular properties, calculation status, predictions, and timing information are collected in CSV files.
 
